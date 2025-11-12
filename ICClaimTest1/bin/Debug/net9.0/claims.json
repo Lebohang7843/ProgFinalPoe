@@ -1,0 +1,79 @@
+[
+  {
+    "Id": 1,
+    "LecturerName": "Lebohang",
+    "HoursWorked": 100,
+    "HourlyRate": 76,
+    "TotalAmount": 7600,
+    "AdditionalNotes": "Has worked",
+    "SubmissionDate": "2025-10-21T15:02:17.7815029+02:00",
+    "Status": 3,
+    "Documents": []
+  },
+  {
+    "Id": 2,
+    "LecturerName": "thabo",
+    "HoursWorked": 100,
+    "HourlyRate": 400,
+    "TotalAmount": 40000,
+    "AdditionalNotes": "worked had",
+    "SubmissionDate": "2025-10-21T15:06:13.4013763+02:00",
+    "Status": 2,
+    "Documents": []
+  },
+  {
+    "Id": 3,
+    "LecturerName": "Thabang",
+    "HoursWorked": 100,
+    "HourlyRate": 500,
+    "TotalAmount": 50000,
+    "AdditionalNotes": "Im just Him",
+    "SubmissionDate": "2025-10-21T16:04:29.6999182+02:00",
+    "Status": 4,
+    "Documents": []
+  },
+  {
+    "Id": 4,
+    "LecturerName": "Lebohang",
+    "HoursWorked": 65,
+    "HourlyRate": 460,
+    "TotalAmount": 29900,
+    "AdditionalNotes": "yeah",
+    "SubmissionDate": "2025-10-22T22:35:57.6894707+02:00",
+    "Status": 3,
+    "Documents": []
+  },
+  {
+    "Id": 5,
+    "LecturerName": "Sfiso",
+    "HoursWorked": 30,
+    "HourlyRate": 390,
+    "TotalAmount": 11700,
+    "AdditionalNotes": "Request for new claim\r\n",
+    "SubmissionDate": "2025-10-22T22:45:32.8926301+02:00",
+    "Status": 2,
+    "Documents": []
+  },
+  {
+    "Id": 6,
+    "LecturerName": "thabo",
+    "HoursWorked": 40,
+    "HourlyRate": 200,
+    "TotalAmount": 8000,
+    "AdditionalNotes": "yeah",
+    "SubmissionDate": "2025-10-22T22:46:38.9024233+02:00",
+    "Status": 3,
+    "Documents": []
+  },
+  {
+    "Id": 7,
+    "LecturerName": "Tshepo",
+    "HoursWorked": 45,
+    "HourlyRate": 450,
+    "TotalAmount": 20250,
+    "AdditionalNotes": "yeah\r\n",
+    "SubmissionDate": "2025-10-22T23:08:55.6645658+02:00",
+    "Status": 3,
+    "Documents": []
+  }
+]
